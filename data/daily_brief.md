@@ -1,4 +1,4 @@
-# Personal Intelligence Brief｜2026-12-04
+# Personal Intelligence Brief｜2026-12-05
 
 ## Notion规模化部署由事件触发的Claude Agent
 
